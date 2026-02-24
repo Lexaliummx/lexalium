@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root { --primary: #0f172a; --accent: #94a3b8; --text: #1e293b; --bg: #ffffff; }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0; color: var(--text); background: var(--bg); line-height: 1.6; }
+        
+        /* Header & Hero */
+        .hero { background: linear-gradient(rgba(15,23,42,0.95), rgba(15,23,42,0.95)), url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=2070&auto=format&fit=crop'); 
+                color: white; padding: 60px 5%; text-align: center; border-bottom: 4px solid var(--accent); }
+        .hero h1 { font-size: 2.5rem; letter-spacing: 2px; margin-bottom: 10px; }
+        .contact-strip { background: #f1f5f9; padding: 10px; text-align: center; border-bottom: 1px solid #cbd5e1; font-weight: bold; font-size: 0.9rem; }
+        .contact-strip a { color: var(--primary); text-decoration: none; margin: 0 15px; }
+
+        /* Sections */
+        .section { padding: 50px 8%; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { border-left: 3px solid var(--primary); padding: 20px; background: #f8fafc; border-radius: 0 8px 8px 0; }
+        h2 { color: var(--primary); font-size: 1.8rem; border-bottom: 2px solid var(--accent); display: inline-block; margin-bottom: 30px; }
+        h3 { color: var(--primary); margin-top: 0; }
+
+        /* Formulario Técnico */
+        .form-container { background: var(--primary); color: white; padding: 40px; border-radius: 8px; margin-top: 30px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-size: 0.85rem; color: var(--accent); }
+        input, select, textarea { width: 100%; padding: 12px; border: none; border-radius: 4px; box-sizing: border-box; }
+        .btn-submit { background: var(--accent); color: var(--primary); border: none; padding: 15px 30px; font-weight: bold; cursor: pointer; width: 100%; border-radius: 4px; text-transform: uppercase; margin-top: 10px; }
+        
+        /* Footer */
+        footer { background: #070a13; color: #94a3b8; padding: 40px 8%; text-align: center; font-size: 0.85rem; }
+        .maps-btn { display: inline-flex; align-items: center; background: white; color: var(--primary); padding: 12px 25px; text-decoration: none; border-radius: 4px; font-weight: bold; margin: 20px 0; border: 1px solid var(--accent); }
+    </style>
+</head>
+<body>
+
+    <div class="contact-strip">
+        Atención Nacional: <a href="tel:5587960026">55 8796 0026</a> | <a href="tel:4426040509">442 604 0509</a> | <a href="mailto:contacto@lexalium.net">contacto@lexalium.net</a>
+    </div>
+
+    <section class="hero">
+        <h1>LEXALIUM</h1>
+        <p>Firma Jurídica de Alta Especialidad | CDMX & Querétaro</p>
+        <p style="color: var(--accent); font-style: italic;">5 años de trayectoria fundamentada en transparencia y rigor técnico.</p>
+    </section>
+
+    <section class="section">
+        <h2>Identidad Institucional</h2>
+        <div class="grid">
+            <div>
+                <p><b>Misión:</b> Proveer soluciones jurídicas integrales mediante el ejercicio del derecho de alta especialidad, garantizando la seguridad patrimonial de nuestros representados a través de estrategias fundamentadas en la ética y la transparencia procesal.</p>
+            </div>
+            <div>
+                <p><b>Visión:</b> Consolidarnos como el referente de eficiencia legal en el Bajío y el Valle de México, distinguiéndonos por la excelencia en la arquitectura legal preventiva y el patrocinio judicial técnico.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: #fdfdfd;">
+        <h2>Práctica Profesional</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Derecho Mercantil y Civil</h3>
+                <p>Especialistas en controversias de alta cuantía, títulos de crédito, incumplimiento de contratos y recuperación de activos bajo términos procesales claros.</p>
+            </div>
+            <div class="card">
+                <h3>Corporativo y Sociedades</h3>
+                <p>Constitución de sociedades, protocolos de asamblea, gobierno corporativo y auditorías de cumplimiento normativo legal.</p>
+            </div>
+            <div class="card">
+                <h3>Protección Preventiva</h3>
+                <p>Blindaje jurídico mediante gestoría especializada, auditoría de contratos (Compliance) y estructuras legales para prevención de riesgos.</p>
+            </div>
+        </div>
+        <p style="margin-top:20px; font-size: 0.9rem; color: #64748b;">* Contamos con especialistas asociados para atención en Materia Familiar y Laboral.</p>
+    </section>
+
+    <section class="section">
+        <div class="form-container">
+            <h2 style="color: white; border-color: var(--accent);">Recepción de Asunto Jurídico</h2>
+            <form action="https://formspree.io/f/contacto@lexalium.net" method="POST">
+                <div class="grid" style="grid-template-columns: 1fr 1fr;">
+                    <div class="form-group">
+                        <label>Nombre o Razón Social</label>
+                        <input type="text" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Materia del Caso</label>
+                    <select name="materia">
+                        <option>Mercantil / Corporativo</option>
+                        <option>Civil</option>
+                        <option>Preventiva / Gestoría</option>
+                        <option>Familiar / Laboral</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Síntesis del Asunto</label>
+                    <textarea name="mensaje" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar para Evaluación Técnica</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="section" style="text-align: center; background: #f8fafc;">
+        <h2>Sede Central</h2>
+        <p>Ejército Republicano 119A, Carretas, 76050 Santiago de Querétaro, Qro.</p>
+        <a href="https://share.google/d5wcBgNxsTwMZkDdf" target="_blank" class="maps-btn">
+            Ver Ubicación en Google Maps
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Lexalium. Todos los derechos reservados.</p>
+        <p><a href="#" style="color: var(--accent); text-decoration: underline;" onclick="alert('Sus datos personales están protegidos conforme a la LFPDPPP. LEXALIUM utilizará la información solo para fines de contacto jurídico.'); return false;">Aviso de Privacidad</a></p>
+    </footer>
+
+</body>
+</html>
